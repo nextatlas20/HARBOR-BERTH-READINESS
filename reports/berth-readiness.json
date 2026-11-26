@@ -1,0 +1,31 @@
+{
+  "cutoff": "2064-04-30T20:00:00Z",
+  "berth_count": 6,
+  "action_count": 3,
+  "actions": [
+    {
+      "berth_id": "BH-103",
+      "name": "South Pier",
+      "result": "NO_RECORD",
+      "selected_observed_at": "-",
+      "inspector": "-",
+      "valid_inspection_count": 0
+    },
+    {
+      "berth_id": "BH-104",
+      "name": "Dry Dock",
+      "result": "RESTRICTED",
+      "selected_observed_at": "2064-04-28T14:00:00Z",
+      "inspector": "Dara Holt",
+      "valid_inspection_count": 1
+    },
+    {
+      "berth_id": "BH-101",
+      "name": "North Quay",
+      "result": "HAZARD",
+      "selected_observed_at": "2064-04-29T08:30:00Z",
+      "inspector": "Milo Chen",
+      "valid_inspection_count": 2
+    }
+  ]
+}
