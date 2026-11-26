@@ -1,0 +1,7 @@
+berth_id,name,district,opened_on,display_order,minimum_score
+BH-101,North Quay,Inner Harbor,2064-03-01,3,90
+BH-102,East Basin,Commercial Reach,2064-02-15,1,85
+BH-103,South Pier,Marina Ward,2064-01-20,6,92
+BH-104,Dry Dock,Works Channel,2064-03-10,2,80
+BH-105,West Jetty,Outer Harbor,2064-02-01,5,88
+BH-106,Ferry Slip,Transit Reach,2064-03-05,4,75
